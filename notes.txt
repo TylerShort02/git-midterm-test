@@ -1,0 +1,2 @@
+Git is powerful version Control System.
+Merging combines work from multiple branches.
